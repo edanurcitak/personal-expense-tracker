@@ -1,3 +1,23 @@
 <resources>
-    <string name="app_name">app</string>
+    <string name="app_name">Harcama Takipçisi</string>
+
+    <!-- Toplam kartı -->
+    <string name="total_expense">Toplam harcama</string>
+    <string name="filtered_total">Filtrelenmiş toplam (%1$s)</string>
+
+    <!-- Liste -->
+    <string name="delete_expense">%1$s harcamasını sil</string>
+    <string name="empty_expenses">Gösterilecek harcama yok</string>
+
+    <!-- Filtre ve sıralama -->
+    <string name="filter_all">Tümü</string>
+    <string name="sort_label">Sırala</string>
+
+    <!-- Harcama ekleme formu -->
+    <string name="add_expense">Harcama ekle</string>
+    <string name="expense_name">Harcama adı</string>
+    <string name="expense_amount">Tutar (TL)</string>
+    <string name="expense_category">Kategori</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
 </resources>
