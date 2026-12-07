@@ -114,7 +114,7 @@ class ExpenseViewModel(
 
     private fun deleteExpense(id: String) {
         // Aynı kayda art arda basıldığında mesajın tekrarlanmasını önler.
-        if (repository.expenses.value.none { it.id == id }) return
+        if (repository.getExpenseById(id) == null) return
 
         repository.deleteExpense(id)
         _effects.trySend(ExpenseEffect.ShowMessage("Harcama silindi"))

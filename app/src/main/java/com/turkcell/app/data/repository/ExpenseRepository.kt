@@ -14,6 +14,9 @@ interface ExpenseRepository {
     /** Tüm harcamaların güncel listesi. Sıralama/filtre sunum katmanında yapılır. */
     val expenses: StateFlow<List<Expense>>
 
+    /** Verilen kimliğe sahip harcamayı döndürür. Kayıt yoksa null döner. */
+    fun getExpenseById(id: String): Expense?
+
     fun addExpense(expense: Expense)
 
     /** Verilen kimliğe sahip harcamayı siler. Kayıt yoksa hiçbir şey yapmaz. */

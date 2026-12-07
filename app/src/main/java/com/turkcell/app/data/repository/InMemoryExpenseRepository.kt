@@ -19,6 +19,9 @@ class InMemoryExpenseRepository(
     private val _expenses = MutableStateFlow(initialExpenses)
     override val expenses: StateFlow<List<Expense>> = _expenses.asStateFlow()
 
+    override fun getExpenseById(id: String): Expense? =
+        _expenses.value.find { it.id == id }
+
     override fun addExpense(expense: Expense) {
         _expenses.update { current -> current + expense }
     }
